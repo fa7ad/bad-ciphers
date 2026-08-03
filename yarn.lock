@@ -1893,7 +1893,7 @@ __metadata:
     eslint-config-prettier: "npm:9.1.0"
     husky: "npm:^9.1.4"
     jsdom: "npm:^24.1.1"
-    nx: "npm:^22.7.2"
+    nx: "npm:^22.7.3"
     prettier: "npm:^3.3.3"
     tslib: "npm:^2.6.3"
     typescript: "npm:~5.5.4"
@@ -2924,9 +2924,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nx/nx-darwin-arm64@npm:22.7.2":
-  version: 22.7.2
-  resolution: "@nx/nx-darwin-arm64@npm:22.7.2"
+"@nx/nx-darwin-arm64@npm:22.7.3":
+  version: 22.7.3
+  resolution: "@nx/nx-darwin-arm64@npm:22.7.3"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
@@ -2938,9 +2938,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nx/nx-darwin-x64@npm:22.7.2":
-  version: 22.7.2
-  resolution: "@nx/nx-darwin-x64@npm:22.7.2"
+"@nx/nx-darwin-x64@npm:22.7.3":
+  version: 22.7.3
+  resolution: "@nx/nx-darwin-x64@npm:22.7.3"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
@@ -2952,9 +2952,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nx/nx-freebsd-x64@npm:22.7.2":
-  version: 22.7.2
-  resolution: "@nx/nx-freebsd-x64@npm:22.7.2"
+"@nx/nx-freebsd-x64@npm:22.7.3":
+  version: 22.7.3
+  resolution: "@nx/nx-freebsd-x64@npm:22.7.3"
   conditions: os=freebsd & cpu=x64
   languageName: node
   linkType: hard
@@ -2966,9 +2966,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nx/nx-linux-arm-gnueabihf@npm:22.7.2":
-  version: 22.7.2
-  resolution: "@nx/nx-linux-arm-gnueabihf@npm:22.7.2"
+"@nx/nx-linux-arm-gnueabihf@npm:22.7.3":
+  version: 22.7.3
+  resolution: "@nx/nx-linux-arm-gnueabihf@npm:22.7.3"
   conditions: os=linux & cpu=arm
   languageName: node
   linkType: hard
@@ -2980,9 +2980,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nx/nx-linux-arm64-gnu@npm:22.7.2":
-  version: 22.7.2
-  resolution: "@nx/nx-linux-arm64-gnu@npm:22.7.2"
+"@nx/nx-linux-arm64-gnu@npm:22.7.3":
+  version: 22.7.3
+  resolution: "@nx/nx-linux-arm64-gnu@npm:22.7.3"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
@@ -2994,9 +2994,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nx/nx-linux-arm64-musl@npm:22.7.2":
-  version: 22.7.2
-  resolution: "@nx/nx-linux-arm64-musl@npm:22.7.2"
+"@nx/nx-linux-arm64-musl@npm:22.7.3":
+  version: 22.7.3
+  resolution: "@nx/nx-linux-arm64-musl@npm:22.7.3"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
@@ -3008,9 +3008,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nx/nx-linux-x64-gnu@npm:22.7.2":
-  version: 22.7.2
-  resolution: "@nx/nx-linux-x64-gnu@npm:22.7.2"
+"@nx/nx-linux-x64-gnu@npm:22.7.3":
+  version: 22.7.3
+  resolution: "@nx/nx-linux-x64-gnu@npm:22.7.3"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
@@ -3022,9 +3022,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nx/nx-linux-x64-musl@npm:22.7.2":
-  version: 22.7.2
-  resolution: "@nx/nx-linux-x64-musl@npm:22.7.2"
+"@nx/nx-linux-x64-musl@npm:22.7.3":
+  version: 22.7.3
+  resolution: "@nx/nx-linux-x64-musl@npm:22.7.3"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
@@ -3036,9 +3036,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nx/nx-win32-arm64-msvc@npm:22.7.2":
-  version: 22.7.2
-  resolution: "@nx/nx-win32-arm64-msvc@npm:22.7.2"
+"@nx/nx-win32-arm64-msvc@npm:22.7.3":
+  version: 22.7.3
+  resolution: "@nx/nx-win32-arm64-msvc@npm:22.7.3"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
@@ -3050,9 +3050,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nx/nx-win32-x64-msvc@npm:22.7.2":
-  version: 22.7.2
-  resolution: "@nx/nx-win32-x64-msvc@npm:22.7.2"
+"@nx/nx-win32-x64-msvc@npm:22.7.3":
+  version: 22.7.3
+  resolution: "@nx/nx-win32-x64-msvc@npm:22.7.3"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
@@ -8936,12 +8936,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"nanoid@npm:^3.3.12":
-  version: 3.3.12
-  resolution: "nanoid@npm:3.3.12"
+"nanoid@npm:^3.3.16":
+  version: 3.3.17
+  resolution: "nanoid@npm:3.3.17"
   bin:
     nanoid: bin/nanoid.cjs
-  checksum: 10/6eec280694e2088d18fb802b1e3bfc4578e27b665b7ecfbe36c7356612fea2f814277056e671e2a1529dff551588a652efdc0bfa39f8a3185bc2247be311872e
+  checksum: 10/54c3238ba6ea31c173ccf70922481814892075dbf1b4636abec249d0b34d5594fc9a8892c04872068674010a11fa3d18316dc06e59e700def131ff9d8e740426
   languageName: node
   linkType: hard
 
@@ -9194,25 +9194,25 @@ __metadata:
   languageName: node
   linkType: hard
 
-"nx@npm:^22.7.2":
-  version: 22.7.2
-  resolution: "nx@npm:22.7.2"
+"nx@npm:^22.7.3":
+  version: 22.7.3
+  resolution: "nx@npm:22.7.3"
   dependencies:
     "@emnapi/core": "npm:1.4.5"
     "@emnapi/runtime": "npm:1.4.5"
     "@emnapi/wasi-threads": "npm:1.0.4"
     "@jest/diff-sequences": "npm:30.0.1"
     "@napi-rs/wasm-runtime": "npm:0.2.4"
-    "@nx/nx-darwin-arm64": "npm:22.7.2"
-    "@nx/nx-darwin-x64": "npm:22.7.2"
-    "@nx/nx-freebsd-x64": "npm:22.7.2"
-    "@nx/nx-linux-arm-gnueabihf": "npm:22.7.2"
-    "@nx/nx-linux-arm64-gnu": "npm:22.7.2"
-    "@nx/nx-linux-arm64-musl": "npm:22.7.2"
-    "@nx/nx-linux-x64-gnu": "npm:22.7.2"
-    "@nx/nx-linux-x64-musl": "npm:22.7.2"
-    "@nx/nx-win32-arm64-msvc": "npm:22.7.2"
-    "@nx/nx-win32-x64-msvc": "npm:22.7.2"
+    "@nx/nx-darwin-arm64": "npm:22.7.3"
+    "@nx/nx-darwin-x64": "npm:22.7.3"
+    "@nx/nx-freebsd-x64": "npm:22.7.3"
+    "@nx/nx-linux-arm-gnueabihf": "npm:22.7.3"
+    "@nx/nx-linux-arm64-gnu": "npm:22.7.3"
+    "@nx/nx-linux-arm64-musl": "npm:22.7.3"
+    "@nx/nx-linux-x64-gnu": "npm:22.7.3"
+    "@nx/nx-linux-x64-musl": "npm:22.7.3"
+    "@nx/nx-win32-arm64-msvc": "npm:22.7.3"
+    "@nx/nx-win32-x64-msvc": "npm:22.7.3"
     "@tybys/wasm-util": "npm:0.9.0"
     "@yarnpkg/lockfile": "npm:1.1.0"
     "@zkochan/js-yaml": "npm:0.0.7"
@@ -9348,9 +9348,9 @@ __metadata:
     "@swc/core":
       optional: true
   bin:
-    nx: dist/bin/nx.js
-    nx-cloud: dist/bin/nx-cloud.js
-  checksum: 10/f35bc2f090b8c8bdfc37e8c30fada493eefdee87272db44e231f72f0d41e951062bbe13d761237a0fd0d4d589fff5c1289517915f94818172415fc132242808e
+    nx: ./dist/bin/nx.js
+    nx-cloud: ./dist/bin/nx-cloud.js
+  checksum: 10/f5160f5078372e656057de05e2510b1d91aae6693d6580e1443fa3024cf2930e612b26a7c7f3e0a547484367556da6480307a922bc9317f5d3ae038b2ec5c1b3
   languageName: node
   linkType: hard
 
@@ -9876,13 +9876,13 @@ __metadata:
   linkType: hard
 
 "postcss@npm:^8.5.6":
-  version: 8.5.15
-  resolution: "postcss@npm:8.5.15"
+  version: 8.5.25
+  resolution: "postcss@npm:8.5.25"
   dependencies:
-    nanoid: "npm:^3.3.12"
+    nanoid: "npm:^3.3.16"
     picocolors: "npm:^1.1.1"
     source-map-js: "npm:^1.2.1"
-  checksum: 10/d02ad19eb1e0fa53a1229ee6d53807eb88f903f2b9a8cac66993367f3ac7dd3b97238c783a54ccbf4145f82f6ca9a5cbd58f089846285d759c8a3259fbea8318
+  checksum: 10/68aaeb314a1b2407e11e926acc0462b01b3e911d3d9e755d06adc5b2ececdefe8432dc3c3c93eacc07138952e17997d4674529061b8e3a338a7ac4c1accfdf98
   languageName: node
   linkType: hard
 
